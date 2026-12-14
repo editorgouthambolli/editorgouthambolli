@@ -7,7 +7,7 @@
 | File / Folder | ఏముంది |
 |---------------|--------|
 | `content/profile.md` | About / Summary (English + తెలుగు), My Journey (2018 → 2022 → 2026), Skills, Education, Hobbies, Quotes, Taglines |
-| `content/projects.md` | Projects: Babu Gari Lokamantha Mayajalame, O Chinna Prema Katha, Kathalu Konni Paathralu, Restaurant Srinu, Mobile shorts, Stats |
+| `content/projects.md` | Projects: Babu Gari Lokamantha Mayajalame, O Chinna Prema Katha, Kathalu Konni Paathralu, Mobile shorts, Stats |
 | `content/all-text-from-every-version.txt` | అన్ని versions లోని ప్రతి ఒక్క text line (1149 lines). ఏదీ miss అవ్వదు |
 | `videos.md` | YouTube links: O Chinna Prema Katha teaser, Babu Gari 7 shorts, check చేయాల్సిన 4 links |
 | `contact.md` | Phone, WhatsApp, Email, 2 Instagram accounts, Location |
