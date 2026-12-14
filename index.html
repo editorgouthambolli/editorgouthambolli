@@ -1,131 +1,149 @@
 <!DOCTYPE html>
-<html lang="te">
+<html lang="en" data-lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Goutham Bolli | Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            background-color: #fcfaff;
-            font-family: 'Inter', sans-serif;
-            color: #1a1a1a;
-        }
-        .glass-card {
-            background: rgba(255, 255, 255, 0.8);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(108, 92, 231, 0.2);
-            border-radius: 24px;
-        }
-        .purple-gradient {
-            background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);
-        }
-        .horizontal-scroll {
-            display: flex;
-            overflow-x: auto;
-            gap: 20px;
-            padding: 10px 0;
-            scrollbar-width: none;
-        }
-        .horizontal-scroll::-webkit-scrollbar {
-            display: none;
-        }
-        .project-card {
-            min-width: 280px;
-            transition: transform 0.3s ease;
-        }
-        .project-card:hover {
-            transform: translateY(-5px);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goutham Bolli · Video Editor & Title Designer</title>
+  <meta name="description" content="Goutham Bolli: video editor and title designer from Sircilla, Telangana. Short films, web series, teasers, reels and cinematic title designs.">
+  <meta property="og:title" content="Goutham Bolli · Video Editor & Title Designer">
+  <meta property="og:description" content="Short films, web series, teasers, reels and cinematic title designs.">
+  <meta property="og:image" content="images/babu-gari-poster.jpg">
+  <meta name="theme-color" content="#0e0f13">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="antialiased">
+<body>
+  <header class="menubar">
+    <a class="brand" href="#top" aria-label="Goutham Bolli home">
+      <span class="brand-mark">GB</span>
+      <span class="brand-file"><b data-i18n="brandName">Goutham Bolli</b><small>portfolio.prproj</small></span>
+    </a>
+    <nav class="menu" aria-label="Main">
+      <a href="#timeline" data-i18n="navProjects">Projects</a>
+      <a href="#media" data-i18n="navVideos">Videos</a>
+      <a href="#titles" data-i18n="navTitles">Title Designs</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <button class="lang" id="langBtn" type="button" aria-label="Switch language"><span data-l="en">EN</span><span data-l="te">తె</span></button>
+  </header>
 
-    <header class="max-w-6xl mx-auto px-6 py-16 text-center">
-        <div class="inline-block px-4 py-1 mb-4 text-xs font-bold tracking-widest text-purple-600 uppercase bg-purple-100 rounded-full">
-            Available for Freelance
+  <main id="top">
+    <!-- PROGRAM MONITOR / HERO -->
+    <section class="hero">
+      <div class="panel monitor">
+        <div class="panel-tab"><span class="dot rec"></span><span data-i18n="programTab">Program: Showreel</span><span class="tc" id="heroTc">00:00:00:00</span></div>
+        <div class="screen" id="heroScreen"></div>
+        <div class="transport" aria-hidden="true">
+          <span class="tbtn">⏮</span><span class="tbtn">◀◀</span><span class="tbtn play">▶</span><span class="tbtn">▶▶</span><span class="tbtn">⏭</span>
         </div>
-        <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">Goutham Bolli</h1>
-        <p class="text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed">
-            విజువల్ స్టోరీటెల్లర్ & వీడియో ఎడిటర్. సినిమాటిక్ అనుభూతిని అందించడమే నా పని.
-        </p>
-    </header>
-
-    <section class="max-w-6xl mx-auto px-6 mb-20 grid grid-cols-2 md:grid-cols-4 gap-4">
-        <div class="glass-card p-6 text-center">
-            <h3 class="text-3xl font-bold text-purple-600">7+</h3>
-            <p class="text-sm text-gray-500">Years Exp</p>
+      </div>
+      <div class="hero-copy">
+        <p class="kicker mono" data-i18n="heroKicker">// sequence 01 · now editing</p>
+        <h1 id="heroName">Goutham Bolli</h1>
+        <p class="hero-role" id="heroRole"></p>
+        <p class="hero-tag" id="heroTag"></p>
+        <div class="cta">
+          <a class="btn primary" href="#timeline" data-i18n="ctaWork">View my work</a>
+          <a class="btn ghost" id="heroWa" href="#contact" target="_blank" rel="noopener" data-i18n="ctaWa">WhatsApp me</a>
         </div>
-        <div class="glass-card p-6 text-center">
-            <h3 class="text-3xl font-bold text-purple-600">50+</h3>
-            <p class="text-sm text-gray-500">Projects</p>
-        </div>
-        <div class="glass-card p-6 text-center">
-            <h3 class="text-3xl font-bold text-purple-600">Adobe</h3>
-            <p class="text-sm text-gray-500">Expertise</p>
-        </div>
-        <div class="glass-card p-6 text-center">
-            <h3 class="text-3xl font-bold text-purple-600">4K</h3>
-            <p class="text-sm text-gray-500">Quality</p>
-        </div>
+        <ul class="stats" id="stats"></ul>
+      </div>
     </section>
 
-    <section class="max-w-6xl mx-auto px-6 mb-20">
-        <h2 class="text-2xl font-bold mb-8 italic">నా వర్క్ కేటగిరీలు</h2>
-        <div class="horizontal-scroll">
-            <div class="project-card glass-card p-8 purple-gradient text-white">
-                <span class="text-3xl">🎬</span>
-                <h3 class="text-xl font-bold mt-4">Short Films</h3>
-                <p class="opacity-80 text-sm mt-2">కంప్లీట్ పోస్ట్ ప్రొడక్షన్ & ఎడిటింగ్.</p>
-            </div>
-            <div class="project-card glass-card p-8 border-2">
-                <span class="text-3xl">✒️</span>
-                <h3 class="text-xl font-bold mt-4 text-purple-700">Title Design</h3>
-                <p class="text-gray-500 text-sm mt-2">యూనిక్ మరియు క్యాచీ టైటిల్ కార్డ్స్.</p>
-            </div>
-            <div class="project-card glass-card p-8 border-2">
-                <span class="text-3xl">⚡</span>
-                <h3 class="text-xl font-bold mt-4 text-purple-700">Teasers</h3>
-                <p class="text-gray-500 text-sm mt-2">హై ఎనర్జీ టీజర్స్ & ట్రైలర్స్.</p>
-            </div>
-            <div class="project-card glass-card p-8 border-2">
-                <span class="text-3xl">📱</span>
-                <h3 class="text-xl font-bold mt-4 text-purple-700">Social Media</h3>
-                <p class="text-gray-500 text-sm mt-2">రీల్స్ & యూట్యూబ్ కంటెంట్.</p>
-            </div>
+    <!-- TIMELINE / PROJECTS -->
+    <section class="sec" id="timeline">
+      <div class="sec-head">
+        <h2><span class="mono">V1</span> <span data-i18n="projectsTitle">Projects</span></h2>
+        <p data-i18n="projectsHint">Tap a clip on the timeline to open the project.</p>
+      </div>
+      <div class="panel tl">
+        <div class="panel-tab"><span data-i18n="timelineTab">Timeline: My Projects</span><span class="tc mono" id="tlTc">00:00:00:00</span></div>
+        <div class="tl-body">
+          <div class="tl-labels mono" aria-hidden="true"><span>V2</span><span>V1</span><span>A1</span></div>
+          <div class="tl-scroll" id="tlScroll">
+            <div class="ruler mono" id="ruler"></div>
+            <div class="tracks" id="tracks"></div>
+            <div class="playhead" id="playhead"><i></i></div>
+          </div>
         </div>
+      </div>
+      <article class="panel source" id="source" aria-live="polite"></article>
     </section>
 
-    <section class="max-w-6xl mx-auto px-6 mb-24">
-        <div class="glass-card overflow-hidden grid md:grid-cols-2 items-center">
-            <div class="p-10">
-                <span class="text-purple-600 font-bold text-sm">FEATURED WORK</span>
-                <h2 class="text-3xl font-bold mt-2 mb-4">O Chinna Prema Katha</h2>
-                <p class="text-gray-600 mb-6 italic leading-relaxed">
-                    "ఈ ప్రాజెక్ట్ కి నేను లీడ్ ఎడిటర్ గా పనిచేశాను. టైటిల్ డిజైన్ నుండి ఎండ్ క్రెడిట్స్ వరకు నా విజువల్ స్టైల్ కనిపిస్తుంది."
-                </p>
-                <div class="flex items-center gap-4">
-                    <span class="text-xs bg-gray-100 px-3 py-1 rounded">Rating: 9.5/10</span>
-                    <a href="#" class="text-purple-600 font-bold hover:underline">లింక్ చూడండి →</a>
-                </div>
-            </div>
-            <div class="h-64 md:h-full bg-gray-200 purple-gradient opacity-30">
-                </div>
-        </div>
+    <!-- MEDIA BROWSER / VIDEOS -->
+    <section class="sec" id="media">
+      <div class="sec-head">
+        <h2><span class="mono">BIN</span> <span data-i18n="videosTitle">All Videos</span></h2>
+        <p data-i18n="videosHint">Every edit, playable right here.</p>
+      </div>
+      <div class="chips" id="videoFilters" role="tablist"></div>
+      <div class="media-grid" id="mediaGrid"></div>
     </section>
 
-    <footer class="bg-white border-t border-gray-100 py-16">
-        <div class="max-w-6xl mx-auto px-6 text-center">
-            <h2 class="text-3xl font-bold mb-8">పని చేద్దామా?</h2>
-            <div class="flex flex-wrap justify-center gap-6">
-                <a href="tel:8341388567" class="text-lg font-medium hover:text-purple-600 transition">📞 83413 88567</a>
-                <a href="#" class="text-lg font-medium hover:text-purple-600 transition">📸 Instagram</a>
-                <a href="#" class="text-lg font-medium hover:text-purple-600 transition">✉️ Email Me</a>
-            </div>
-            <p class="mt-12 text-gray-400 text-sm">© 2026 Goutham Bolli. All Rights Reserved.</p>
-        </div>
-    </footer>
+    <!-- TITLE DESIGNS -->
+    <section class="sec" id="titles">
+      <div class="sec-head">
+        <h2><span class="mono">GFX</span> <span data-i18n="titlesTitle">Title Designs</span></h2>
+        <p data-i18n="titlesHint">Main titles, intros and logos.</p>
+      </div>
+      <div class="titles-grid" id="titlesGrid"></div>
+    </section>
 
+    <!-- REVIEWS -->
+    <section class="sec" id="reviews">
+      <div class="sec-head">
+        <h2><span class="mono">MKR</span> <span data-i18n="reviewsTitle">Reviews</span></h2>
+        <p data-i18n="reviewsHint">What directors and clients say.</p>
+      </div>
+      <div class="reviews" id="reviewsList"></div>
+    </section>
+
+    <!-- ABOUT / EFFECT CONTROLS -->
+    <section class="sec about" id="about">
+      <div class="sec-head">
+        <h2><span class="mono">FX</span> <span data-i18n="aboutTitle">About me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="panel pad">
+          <div class="panel-tab"><span data-i18n="aboutTab">Clip info</span></div>
+          <p class="about-text" id="aboutText"></p>
+          <p class="quote" id="quote"></p>
+          <div class="journey" id="journey"></div>
+        </div>
+        <div class="panel pad">
+          <div class="panel-tab"><span data-i18n="skillsTab">Effect Controls: Skills</span></div>
+          <ul class="skills" id="skills"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / EXPORT -->
+    <section class="sec" id="contact">
+      <div class="panel export">
+        <div class="panel-tab"><span data-i18n="exportTab">Export Settings</span></div>
+        <div class="export-body">
+          <h2 data-i18n="contactTitle">Let's edit your story.</h2>
+          <p data-i18n="contactText">Short film, web series, wedding, reels or title design: send me a message.</p>
+          <div class="export-grid" id="contactLinks"></div>
+          <p class="mono muted" id="location"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot mono">
+    <span>© <span id="year"></span> Goutham Bolli</span>
+    <span data-i18n="footRender">Rendered in Sircilla · 24 fps</span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" type="button" aria-label="Close">✕</button>
+    <div class="lb-body" id="lbBody"></div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
 </body>
 </html>

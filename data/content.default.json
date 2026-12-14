@@ -1,0 +1,120 @@
+{
+  "site": {
+    "name": "Goutham Bolli",
+    "name_te": "గౌతమ్ బొల్లి",
+    "role": "Video Editor · Title Designer · Visual Storyteller",
+    "role_te": "వీడియో ఎడిటర్ · టైటిల్ డిజైనర్ · విజువల్ స్టోరీటెల్లర్",
+    "tagline": "I don't just edit videos; I craft emotions.",
+    "tagline_te": "విజువల్స్ తో ఎమోషన్స్ ని పండించడమే నా స్టైల్.",
+    "about": "I'm Goutham, a video editor and title designer from Sircilla, Telangana. My journey started in 2018 with a smartphone and KineMaster. Today I work in Adobe Premiere Pro, After Effects and Illustrator, turning raw footage into cinematic stories for short films, web series, teasers, reels and title designs.",
+    "about_te": "నేను గౌతమ్, సిరిసిల్ల (తెలంగాణ) నుండి వీడియో ఎడిటర్ & టైటిల్ డిజైనర్. 2018లో ఒక స్మార్ట్‌ఫోన్, KineMaster తో నా ప్రయాణం మొదలైంది. ఇప్పుడు Premiere Pro, After Effects, Illustrator తో షార్ట్ ఫిల్మ్స్, వెబ్ సిరీస్, టీజర్స్, రీల్స్, టైటిల్ డిజైన్స్ కి సినిమాటిక్ ఎడిటింగ్ చేస్తాను.",
+    "quote": "Ambition > Condition",
+    "location": "Sircilla, Telangana",
+    "phone": "+91 83413 88567",
+    "whatsapp": "918341388567",
+    "email": "gouthambolli576@gmail.com",
+    "instagram": "editorgouthambolli",
+    "instagram_personal": "gouthambolli_nani",
+    "showreel": "https://www.youtube.com/watch?v=OkYXCAz_-Kg",
+    "stats": [
+      { "value": "7+", "label": "Years editing", "label_te": "సంవత్సరాల అనుభవం" },
+      { "value": "50+", "label": "Projects", "label_te": "ప్రాజెక్ట్స్" },
+      { "value": "48", "label": "Title designs", "label_te": "టైటిల్ డిజైన్స్" },
+      { "value": "500K+", "label": "Views on one series", "label_te": "ఒక సిరీస్ వ్యూస్" }
+    ],
+    "skills": [
+      { "name": "Adobe Premiere Pro", "detail": "Timeline editing, pacing, match cuts", "level": 90 },
+      { "name": "Adobe After Effects", "detail": "Motion graphics, VFX, title animation", "level": 80 },
+      { "name": "Adobe Illustrator", "detail": "Cinematic title design, logos", "level": 80 },
+      { "name": "Color & BGM", "detail": "Color grading, background score, sound design", "level": 75 },
+      { "name": "Alight Motion · KineMaster", "detail": "Mobile edits, reels, chat edits", "level": 95 }
+    ],
+    "journey": [
+      { "year": "2018", "title": "The Genesis", "text": "Started editing on a smartphone with KineMaster. Seven mobile shorts and unique chat edits in Alight Motion.", "text_te": "స్మార్ట్‌ఫోన్, KineMaster తో ప్రయాణం మొదలు. 7 మొబైల్ షార్ట్స్, Alight Motion లో చాట్ ఎడిట్స్." },
+      { "year": "2022", "title": "The Breakthrough", "text": "Introduced to Director Prithvi and edited 7 shorts for the web series Babu Gari Lokamantha Mayajalame, all on mobile.", "text_te": "డైరెక్టర్ పృథ్వీ గారి వెబ్ సిరీస్ 'బాబు గారి లోకమంతా మాయాజాలమే' కోసం 7 షార్ట్స్, మొత్తం మొబైల్ లోనే." },
+      { "year": "2026", "title": "Now", "text": "7+ years in. Premiere Pro, After Effects and Illustrator: short films, title designs, teasers and series.", "text_te": "7+ ఏళ్ళ అనుభవం. Premiere Pro, After Effects, Illustrator తో షార్ట్ ఫిల్మ్స్, టైటిల్స్, టీజర్స్." }
+    ]
+  },
+  "projects": [
+    {
+      "id": "babu-gari-lokamantha-mayajalame",
+      "title": "Babu Gari Lokamantha Mayajalame",
+      "title_te": "బాబు గారి లోకమంతా మాయాజాలమే",
+      "type": "Web Series",
+      "year": "2022",
+      "role": "Editor · 7 promotional shorts (edited on mobile)",
+      "director": "Prithvi",
+      "description": "My first professional project. A huge thanks to Pruthvi Anna for trusting me to edit 7 shorts for this web series. Every edit was crafted on my mobile with Alight Motion. This project will always hold a special place in my heart.",
+      "description_te": "నా మొదటి ప్రొఫెషనల్ ప్రాజెక్ట్. ఈ వెబ్ సిరీస్ కోసం 7 షార్ట్స్ ఎడిట్ చేసే బాధ్యత ఇచ్చిన పృథ్వీ అన్నకి హృదయపూర్వక ధన్యవాదాలు. ప్రతి ఎడిట్ నా మొబైల్ లో Alight Motion తో చేశాను.",
+      "rating": 0,
+      "badge": "500K+ views",
+      "poster": "images/babu-gari-poster.jpg",
+      "featured": true,
+      "videos": [
+        "https://www.youtube.com/shorts/qapXhJJNAy8",
+        "https://www.youtube.com/shorts/QZ-oVwPiynk",
+        "https://www.youtube.com/shorts/B40DUa3aido",
+        "https://www.youtube.com/shorts/ToqrBwMIfbI",
+        "https://www.youtube.com/shorts/hf5PijeSxmI",
+        "https://www.youtube.com/shorts/fmhoa_RT6Uk",
+        "https://www.youtube.com/shorts/PlCYKdb-PZc"
+      ],
+      "reviews": [
+        { "name": "Client feedback", "text": "Goutham's dedication to cinematic storytelling is exceptional.", "rating": 0 }
+      ]
+    },
+    {
+      "id": "o-chinna-prema-katha",
+      "title": "O Chinna Prema Katha",
+      "title_te": "ఓ చిన్న ప్రేమ కథ",
+      "type": "Short Film",
+      "year": "",
+      "role": "Lead Editor · BGM · Title Design · Color",
+      "director": "",
+      "description": "A story of love and destiny. I worked as the lead editor: cinematic editing, background score, color grading, title design and end credits.",
+      "description_te": "ఈ ప్రాజెక్ట్ కి నేను లీడ్ ఎడిటర్. సినిమాటిక్ ఎడిటింగ్, BGM, కలర్ గ్రేడింగ్, టైటిల్ డిజైన్ నుండి ఎండ్ క్రెడిట్స్ వరకు నా విజువల్ స్టైల్ కనిపిస్తుంది.",
+      "rating": 9.5,
+      "badge": "",
+      "poster": "",
+      "featured": true,
+      "videos": ["https://www.youtube.com/watch?v=OkYXCAz_-Kg"],
+      "reviews": []
+    },
+    {
+      "id": "kathalu-konni-paathralu",
+      "title": "Kathalu Konni Paathralu",
+      "title_te": "కథలు కొన్ని పాత్రలు",
+      "type": "Title Design",
+      "year": "",
+      "role": "Title Designer · Intro Editor",
+      "director": "",
+      "description": "Designed the cinematic main title and a high-impact intro.",
+      "description_te": "సినిమాటిక్ మెయిన్ టైటిల్, హై-ఇంపాక్ట్ ఇంట్రో డిజైన్ చేశాను.",
+      "rating": 9,
+      "badge": "",
+      "poster": "",
+      "featured": false,
+      "videos": [],
+      "reviews": []
+    },
+    {
+      "id": "apeksha",
+      "title": "Apeksha",
+      "title_te": "అపేక్ష",
+      "type": "Web Series",
+      "year": "2026",
+      "role": "Creator · Avyaya Pixels",
+      "director": "",
+      "description": "An AI short-film web series, vertical 9:16. In hope of a true bond. Coming soon.",
+      "description_te": "వర్టికల్ AI షార్ట్ ఫిల్మ్ వెబ్ సిరీస్. త్వరలో.",
+      "rating": 0,
+      "badge": "Coming soon",
+      "poster": "images/apeksha-banner.jpg",
+      "featured": true,
+      "videos": [],
+      "reviews": []
+    }
+  ],
+  "videos": [],
+  "titles": []
+}

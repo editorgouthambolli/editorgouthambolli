@@ -1,0 +1,7 @@
+# Live content written by the admin panel on the server (never overwrite from git)
+data/content.json
+data/backups/
+uploads/*
+!uploads/.htaccess
+admin/private/*
+!admin/private/.htaccess
