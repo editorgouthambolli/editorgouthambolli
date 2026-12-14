@@ -30,14 +30,14 @@
 - **Video:** పాత site లో link లేదు ("View Project →" button మాత్రమే)
 - "రెండు ప్రధాన ప్రాజెక్టులకు సినిమాటిక్ టైటిల్స్ మరియు హై-ఇంపాక్ట్ ఇంట్రోస్ డిజైన్ చేశాను." (Designed high-quality cinematic main titles and intros for two major streaming projects.)
 
-## 4. Restaurant Srinu
-- పాత site లో placeholder card గా మాత్రమే ఉంది (poster image లేదు, details లేవు). మీ నుండి details కావాలి.
-
-## 5. Mobile Shorts (2018–2022)
+## 4. Mobile Shorts (2018–2022)
 - KineMaster / Alight Motion తో 7 mobile shorts, Chat Edits. Video links site లో లేవు.
 
-## 6. Other numbers / categories site లో ఉన్నవి
+## 5. Other numbers / categories site లో ఉన్నవి
 - "48 Titles" (Title Designing count)
 - Stats: 7+ Years Exp, 50+ Projects, Adobe Expertise, 4K Quality
 - Categories used at different times: Title Designing, Short Films, Teasers & Trailers, Wedding Invites (Love & Traditions), Vlogs & Travel (Life in Motion), Viral Reels / Shorts (Quick & Impactful), Social Media Edits, Digital Invites / Event Intros
 - Social Media: "Reels & Shorts Content Specialist – Expertly edited engaging YouTube Shorts and Instagram Reels with a focus on pacing and transitions."
+
+## గమనిక: "Restaurant Srinu" మీ project కాదు
+24–25 Mar 2026 మధ్య ట్రై చేసిన Netflix-style test design లో, "Continue Watching" row లో ఒక sample (placeholder) card గా మాత్రమే ఉంది. Image కూడా "Restaurant Srinu" అని రాసిన నల్ల box. Video లేదు. 25 Mar నే తీసేశారు, live site లో లేదు. కొత్త website లో పెట్టొద్దు.

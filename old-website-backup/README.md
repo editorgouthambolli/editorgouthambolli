@@ -23,7 +23,6 @@
 - **Live site check:** Live site ని (editorgouthambolli.com) direct గా open చేసి compare చేయలేదు. Network permission ఇస్తే అది కూడా check చేస్తా. Repo లో చివరి version (13 Apr 2026) నే live లో ఉండే అవకాశం ఎక్కువ.
 
 ## Details కావాల్సినవి
-- Restaurant Srinu project details
 - Kathalu Konni Paathralu video link
 - Title designs images / videos ("48 Titles")
 - `videos.md` లో "check చేయాల్సినవి" links ఏ project వో
