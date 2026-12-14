@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDITOR GOUTHAM BOLLI | Official Portfolio</title>
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-black: #000000;
+            --gold-gradient: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            --accent-gold: #d4af37;
+            --text-gray: #cccccc;
+            --panel-bg: rgba(255, 255, 255, 0.03);
+            --border-gold: rgba(212, 175, 55, 0.3);
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg-black);
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 25px;
+        }
+
+        /* Hero Header Section */
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .main-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            margin: 0;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 12px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            margin-top: 15px;
+            font-weight: 500;
+        }
+
+        /* Glass Panel Styling */
+        .panel {
+            background: var(--panel-bg);
+            border: 1px solid var(--border-gold);
+            border-radius: 8px;
+            padding: 40px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        .intro-text {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: var(--text-gray);
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* Section Headings with Gold Texture */
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+            margin-bottom: 30px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid var(--border-gold);
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-box b {
+            display: block;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            margin-bottom: 10px;
+        }
+
+        .skill-box p {
+            margin: 0;
+            font-size: 14px;
+            color: var(--text-gray);
+        }
+
+        /* Contact Header Style */
+        .contact-header {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-gray);
+            margin: 20px 0;
+            letter-spacing: 1px;
+        }
+
+        /* CTA Section */
+        .cta-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 18px 45px;
+            background: var(--gold-gradient);
+            color: #000;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: 700;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .footer-quote {
+            text-align: center;
+            margin-top: 80px;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.3rem;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 600px) {
+            .panel { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1 class="main-title">EDITOR GOUTHAM BOLLI</h1>
+            <div class="subtitle">Visual Storyteller & Content Creator</div>
+            <div class="contact-header">
+                📍 Sircilla, Telangana &nbsp; | &nbsp; 📞 83413 88567 &nbsp; | &nbsp; 📧 gouthambolli576@gmail.com
+            </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <div class="panel">
+            <div class="intro-text">
+                "Hi everyone! I’m Goutham, a passionate Video Editor and Content Writer, with a strong love for storytelling through visual editing. I specialize in creating engaging and impactful content using tools like Adobe Premiere Pro, After Effects, Alight Motion, and KineMaster."
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <h2>Skills & Software Expertise</h2>
+        <div class="panel">
+            <div class="skills-grid">
+                <div class="skill-box"><b>🎞️ Master Editing</b>YouTube, Cinematic Reels, Shorts & Vlogs.</div>
+                <div class="skill-box"><b>💥 Visual Effects</b>Advanced Motion Graphics in Adobe After Effects.</div>
+                <div class="skill-box"><b>🎛️ Post-Production</b>Professional timeline editing in Adobe Premiere Pro.</div>
+                <div class="skill-box"><b>📱 Mobile Craft</b>Advanced editing in Alight Motion & KineMaster.</div>
+                <div class="skill-box"><b>✍️ Content Writing</b>Professional Scriptwriting, Captions & Descriptions.</div>
+                <div class="skill-box"><b>🧠 Film Analysis</b>Understanding Editing Styles, Pacing & Cinematics.</div>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <h2>Education</h2>
+        <div class="panel" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+            <div>
+                <strong style="font-size: 1.1rem; color: #fff;">Matriculation (SSC)</strong><br>
+                <span style="color: var(--text-gray);">Thakshashila English High School, Sircilla</span>
+            </div>
+            <div style="font-family: 'Playfair Display'; font-size: 1.8rem; color: var(--accent-gold); font-weight: 700;">Scored: 80%</div>
+        </div>
+
+        <!-- Hobbies Section -->
+        <h2>Hobbies & Interests</h2>
+        <div class="panel">
+            <ul style="margin: 0; padding-left: 20px; color: var(--text-gray); line-height: 2;">
+                <li>Watching movies and studying their editing techniques.</li>
+                <li>Analyzing story pacing, transitions, and effects.</li>
+            </ul>
+        </div>
+
+        <!-- CTA Section -->
+        <div style="text-align: center; margin-top: 40px;">
+            <p style="text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: var(--accent-gold);">Ready for Collaboration?</p>
+            <a href="https://wa.me/918341388567" class="cta-button">Initialize Project</a>
+            <p style="margin-top: 20px; font-size: 12px; color: #666;">💬 DM for freelance or collaboration!</p>
+        </div>
+
+        <div class="footer-quote">“Every cut tells a story – Let me help tell yours.”</div>
+    </div>
+
+</body>
+</html>

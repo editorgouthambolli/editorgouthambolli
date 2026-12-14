@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goutham Bolli | Editor & Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --glass: rgba(255, 255, 255, 0.05);
+            --border: rgba(212, 175, 55, 0.2);
+        }
+
+        body {
+            margin: 0;
+            background: #000;
+            color: #fff;
+            font-family: 'Montserrat', sans-serif;
+            background-image: radial-gradient(circle at 5% 5%, rgba(212, 175, 55, 0.1) 0%, transparent 40%),
+                              radial-gradient(circle at 95% 95%, rgba(212, 175, 55, 0.1) 0%, transparent 40%);
+        }
+
+        .container { max-width: 850px; margin: auto; padding: 60px 20px; }
+
+        header { text-align: center; margin-bottom: 60px; }
+
+        .name {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(3.5rem, 10vw, 5rem);
+            color: var(--gold);
+            margin: 0;
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .tagline { letter-spacing: 7px; font-size: 0.8rem; text-transform: uppercase; opacity: 0.8; margin-top: 10px; }
+
+        /* Glass Panels */
+        .glass-panel {
+            background: var(--glass);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 35px;
+            transition: 0.4s ease;
+        }
+
+        .glass-panel:hover {
+            border-color: var(--gold);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+        }
+
+        h2 { font-size: 0.75rem; letter-spacing: 5px; text-transform: uppercase; color: var(--gold); text-align: center; margin-bottom: 30px; }
+
+        /* Skills Grid with Real Logos */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-item { display: flex; align-items: center; gap: 15px; }
+
+        .logo-img {
+            width: 45px;
+            height: 45px;
+            object-fit: contain;
+            filter: drop-shadow(0 0 5px rgba(255,255,255,0.2));
+        }
+
+        .skill-text b { display: block; color: var(--gold); font-size: 0.85rem; margin-bottom: 3px; }
+        .skill-text p { font-size: 0.8rem; color: #bbb; margin: 0; }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 18px 50px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: 0.4s;
+            margin-top: 20px;
+        }
+
+        .btn:hover { background: var(--gold); color: #000; box-shadow: 0 0 30px var(--gold); }
+
+        .footer-quote {
+            text-align: center;
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-top: 80px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <p style="font-size: 0.7rem; color: var(--gold);">📍 SIRCILLA, TELANGANA</p>
+            <h1 class="name">Goutham Bolli</h1>
+            <div class="tagline">Video Editor & Title Designer</div>
+            <p style="font-size: 0.8rem; color: #777; margin-top: 15px;">83413 88567 | gouthambolli576@gmail.com</p>
+        </header>
+
+        <!-- Summary -->
+        <div class="glass-panel">
+            <p style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.2rem; text-align: center; line-height: 1.8;">
+                "Hi everyone! I’m Goutham, a passionate Video Editor and Content Writer. With a sharp eye for detail and a creative mindset, I turn raw footage into visually compelling cinematic videos."
+            </p>
+        </div>
+
+        <h2>Software Expertise & Skills</h2>
+        <div class="glass-panel">
+            <div class="skills-grid">
+                <!-- Premiere Pro -->
+                <div class="skill-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg" class="logo-img">
+                    <div class="skill-text"><b>PREMIERE PRO</b><p>Professional Cinematic Editing</p></div>
+                </div>
+                <!-- After Effects -->
+                <div class="skill-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg" class="logo-img">
+                    <div class="skill-text"><b>AFTER EFFECTS</b><p>Visual Effects & Motion Graphics</p></div>
+                </div>
+                <!-- Illustrator -->
+                <div class="skill-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg" class="logo-img">
+                    <div class="skill-text"><b>ILLUSTRATOR</b><p>Cinematic Title Design & Graphics</p></div>
+                </div>
+                <!-- Alight Motion -->
+                <div class="skill-item">
+                    <img src="https://raw.githubusercontent.com/ArielSalgado/ArielSalgado/main/assets/alight-motion.png" class="logo-img" onerror="this.src='https://play-lh.googleusercontent.com/979u7yT0q6vV_Y4eXfX5Bq_r-e5hK5lS0k2l4h3z1X_l_H_J0p4F_V_v_V_v_V_v_V_v'">
+                    <div class="skill-text"><b>ALIGHT MOTION</b><p>High-end Mobile Motion Design</p></div>
+                </div>
+                <!-- KineMaster / Video Editing -->
+                <div class="skill-item">
+                    <span style="font-size: 35px;">🎞️</span>
+                    <div class="skill-text"><b>VIDEO EDITING</b><p>YouTube, Reels & Short Films</p></div>
+                </div>
+                <!-- Content Writing -->
+                <div class="skill-item">
+                    <span style="font-size: 35px;">✍️</span>
+                    <div class="skill-text"><b>CONTENT WRITING</b><p>Scriptwriting & Storytelling</p></div>
+                </div>
+            </div>
+        </div>
+
+        <h2>Background & Education</h2>
+        <div class="glass-panel">
+            <div class="info-row">
+                <span><b>Matriculation (SSC)</b><br><small style="color:#888">Thakshashila English High School, Sircilla</small></span>
+                <span style="font-size: 1.5rem; color: var(--gold);">80%</span>
+            </div>
+            <div class="info-row">
+                <span><b>Interests</b></span>
+                <span>Film Study & Cinematic Analysis</span>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <p style="color: #aaa;">💬 Available for Collaboration & Freelance Projects</p>
+            <a href="https://wa.me/918341388567" class="btn">Let’s Work Together!</a>
+        </div>
+
+        <div class="footer-quote">“Every cut tells a story – Let me help tell yours.”</div>
+    </div>
+
+</body>
+</html>

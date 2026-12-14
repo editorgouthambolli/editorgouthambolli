@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goutham Bolli | Cinematic Storyteller</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0; 
+            padding: 40px 10px;
+            background: linear-gradient(180deg, #ffffff 0%, #f3e8ff 45%, #c084fc 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* --- Animations --- */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- Header --- */
+        .glass-header {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 30px;
+            padding: 45px 20px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+            width: 90%;
+            max-width: 800px;
+            margin-bottom: 30px;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .name {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            background: linear-gradient(to bottom, #4c1d95 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 0;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        /* --- Common Glass Box Style --- */
+        .glass-box {
+            margin: 20px auto;
+            padding: 40px 30px;
+            background: rgba(255, 255, 255, 0.25); 
+            backdrop-filter: blur(20px) saturate(160%);
+            -webkit-backdrop-filter: blur(20px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 25px;
+            width: 90%;
+            max-width: 800px;
+            position: relative;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            box-sizing: border-box;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        .box-label {
+            position: absolute;
+            top: -12px;
+            left: 30px;
+            background: #7c3aed;
+            color: white;
+            font-size: 0.65rem;
+            padding: 6px 18px;
+            border-radius: 8px;
+            letter-spacing: 2px;
+            font-weight: 700;
+            box-shadow: 0 5px 15px rgba(124, 58, 237, 0.3);
+        }
+
+        .content-text {
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            line-height: 1.8;
+            color: #1e1b4b;
+            margin: 0;
+        }
+
+        b { color: #6d28d9; }
+
+    </style>
+</head>
+<body>
+
+    <!-- Step 1: Header -->
+    <div class="glass-header">
+        <h1 class="name">Goutham Bolli</h1>
+        <div style="letter-spacing: 8px; font-size: 0.7rem; color: #5b21b6; text-transform: uppercase; margin-top: 10px;">THE CINEMATIC STORYTELLER</div>
+    </div>
+
+    <!-- Step 2: Professional Summary -->
+    <div class="glass-box">
+        <div class="box-label">PROFESSIONAL SUMMARY</div>
+        <p class="content-text">
+            Hi everyone! I’m <b>Goutham</b>, a passionate <b>Video Editor</b> and <b>Content Writer</b>. I specialize in creating engaging content using <b>Adobe Premiere Pro, After Effects, Alight Motion, and KineMaster.</b>
+        </p>
+    </div>
+
+    <!-- Step 3: My Journey (2018 - 2022) -->
+    <div class="glass-box" style="animation-delay: 0.3s;">
+        <div class="box-label">MY JOURNEY (2018 - 2022)</div>
+        <p class="content-text">
+            నా ఎడిటింగ్ ప్రయాణం <b>2018</b>లో ఒక చిన్న మొబైల్‌తో మొదలైంది. అప్పట్లో <b>KineMaster</b>లో ఎడిటింగ్ చేస్తూ నాలోని సృజనాత్మకతను వెతుక్కునేవాడిని. 
+            <br><br>
+            చాలా నేర్చుకుంటూ, మారుతూ వచ్చిన నా ప్రయాణంలో <b>2022</b> ఒక మైలురాయి. గౌరవనీయులైన డైరెక్టర్ <b>Prithvi</b> గారితో కలిసి నా మొదటి ప్రాజెక్ట్ చేసే అవకాశం దక్కింది. అక్కడి నుండి నా సినిమాటిక్ జర్నీ ఒక కొత్త మలుపు తీసుకుంది.
+        </p>
+    </div>
+
+</body>
+</html>

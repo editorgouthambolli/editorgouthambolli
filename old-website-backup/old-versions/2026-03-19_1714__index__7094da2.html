@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goutham Bolli | Cinematic Storyteller</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0; 
+            padding: 40px 10px;
+            background: linear-gradient(180deg, #ffffff 0%, #f3e8ff 45%, #c084fc 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* --- Motion Animations --- */
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* --- Header --- */
+        .glass-header {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 30px;
+            padding: 45px 20px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+            width: 95%;
+            max-width: 800px;
+            margin-bottom: 30px;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .name {
+            font-size: clamp(2.2rem, 8vw, 4.5rem);
+            background: linear-gradient(to bottom, #4c1d95 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 0;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        /* --- Glass Box Common Style --- */
+        .glass-box {
+            margin: 25px auto;
+            padding: 40px 30px;
+            background: rgba(255, 255, 255, 0.25); 
+            backdrop-filter: blur(20px) saturate(160%);
+            -webkit-backdrop-filter: blur(20px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 25px;
+            width: 95%;
+            max-width: 800px;
+            position: relative;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            box-sizing: border-box;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        .box-label {
+            position: absolute;
+            top: -12px;
+            left: 30px;
+            background: #7c3aed;
+            color: white;
+            font-size: 0.65rem;
+            padding: 6px 18px;
+            border-radius: 8px;
+            letter-spacing: 2px;
+            font-weight: 700;
+            z-index: 1;
+            box-shadow: 0 5px 15px rgba(124, 58, 237, 0.3);
+        }
+
+        .content-text {
+            font-size: clamp(0.9rem, 2vw, 1.05rem);
+            line-height: 1.8;
+            color: #1e1b4b;
+            margin: 0;
+        }
+
+        b { color: #6d28d9; }
+    </style>
+</head>
+<body>
+
+    <!-- Step 1: Header -->
+    <div class="glass-header">
+        <h1 class="name">Goutham Bolli</h1>
+        <div style="letter-spacing: 8px; font-size: 0.65rem; color: #5b21b6; text-transform: uppercase; margin-top: 10px;">THE CINEMATIC STORYTELLER</div>
+    </div>
+
+   <!-- Step 2: Professional Summary -->
+    <div class="glass-box" style="margin: 20px 15px; padding: 25px; text-align: left; background: rgba(124, 58, 237, 0.08); border: 1px solid rgba(124, 58, 237, 0.3); border-radius: 20px; backdrop-filter: blur(10px);">
+        <div style="display: inline-block; background: #7c3aed; color: white; padding: 5px 15px; border-radius: 50px; font-size: 0.7rem; font-weight: bold; margin-bottom: 15px; letter-spacing: 1px;">PROFESSIONAL SUMMARY</div>
+        <p style="color: #333; font-size: 0.95rem; line-height: 1.6; margin: 0;">
+            I am a passionate <span style="color: #7c3aed; font-weight: bold;">Cinematic Storyteller</span> specializing in turning raw footage into impactful visual narratives. With mastery in <b>Adobe Premiere Pro, After Effects, and Alight Motion</b>, I ensure every frame tells a story with maximum emotional impact.
+        </p>
+    </div>
+
+    <!-- Step 3: My Journey -->
+    <div class="glass-box" style="margin: 20px 15px; padding: 25px; text-align: left; background: rgba(124, 58, 237, 0.08); border: 1px solid rgba(124, 58, 237, 0.3); border-radius: 20px; backdrop-filter: blur(10px);">
+        <div style="display: inline-block; background: #7c3aed; color: white; padding: 5px 15px; border-radius: 50px; font-size: 0.7rem; font-weight: bold; margin-bottom: 15px; letter-spacing: 1px;">BEYOND LIMITS: MY JOURNEY</div>
+        <p style="color: #333; font-size: 0.95rem; line-height: 1.6; margin: 0;">
+            Started with a smartphone in 2018, my 7-year journey is a testament that <span style="color: #7c3aed; font-weight: bold;">Ambition > Condition</span>. After mastering mobile editing with 7+ impactful shorts, I transitioned to professional desktop tools, proving that true creativity knows no boundaries.
+        </p>
+    </div>
+
+    <!-- Step 4: Breakthrough Moment -->
+    <div class="glass-box" style="margin: 20px 15px; padding: 25px; text-align: left; background: rgba(124, 58, 237, 0.08); border: 1px solid rgba(124, 58, 237, 0.3); border-radius: 20px; backdrop-filter: blur(10px);">
+        <div style="display: inline-block; background: #7c3aed; color: white; padding: 5px 15px; border-radius: 50px; font-size: 0.7rem; font-weight: bold; margin-bottom: 15px; letter-spacing: 1px;">THE BREAKTHROUGH MOMENT (2022)</div>
+        <p style="color: #333; font-size: 0.95rem; line-height: 1.6; margin: 0;">
+            Every great story needs a bridge. In 2022, recognized by my best friend and introduced to <b>Director Prithvi</b>, I got my first big break: <span style="color: #7c3aed; font-style: italic;">'Babu Gari Lokamantha Mayajalame'</span>. This project transformed my home-grown passion into a professional mission.
+        </p>
+    </div>
+
+    <!-- Step 5: Unstoppable Passion -->
+    <div class="glass-box" style="margin: 20px 15px; padding: 25px; text-align: left; background: rgba(124, 58, 237, 0.08); border: 1px solid rgba(124, 58, 237, 0.3); border-radius: 20px; backdrop-filter: blur(10px);">
+        <div style="display: inline-block; background: #7c3aed; color: white; padding: 5px 15px; border-radius: 50px; font-size: 0.7rem; font-weight: bold; margin-bottom: 15px; letter-spacing: 1px;">UNSTOPPABLE PASSION</div>
+        <p style="color: #333; font-size: 0.95rem; line-height: 1.6; margin: 0;">
+            My journey from crafting unique <b>Chat Edits on Alight Motion</b> to cinematic projects proves that you don't need a high-end studio to create magic. Whether it's a mobile screen or a professional timeline, my work is driven by one core philosophy: <span style="color: #7c3aed; font-weight: bold;">"Creativity has no limits when passion leads the way."</span>
+        </p>
+    </div>
+          <!-- 1. TECHNICAL ARSENAL HEADING -->
+<div style="text-align: center; margin-top: 40px; margin-bottom: 25px;">
+    <h2 style="color: #4c1d95; font-size: 1.3rem; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; margin: 0; display: inline-block; border-bottom: 3px solid #7c3aed; padding-bottom: 5px;">
+        TECHNICAL ARSENAL
+    </h2>
+</div>
+
+<!-- 2. SKILLS GRID SECTION (4 BOXES) -->
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; padding: 0 15px; max-width: 500px; margin: 0 auto;">
+    <div class="glass-box" style="padding: 15px; text-align: center; border: 1.5px solid rgba(124, 58, 237, 0.2); min-height: 85px; display: flex; flex-direction: column; justify-content: center;">
+        <div style="font-weight: 800; color: #4c1d95; font-size: 0.85rem;">PREMIERE PRO</div>
+        <div style="font-size: 0.65rem; color: #666; margin-top: 5px;">Editing</div>
+    </div>
+    <div class="glass-box" style="padding: 15px; text-align: center; border: 1.5px solid rgba(124, 58, 237, 0.2); min-height: 85px; display: flex; flex-direction: column; justify-content: center;">
+        <div style="font-weight: 800; color: #4c1d95; font-size: 0.85rem;">AFTER EFFECTS</div>
+        <div style="font-size: 0.65rem; color: #666; margin-top: 5px;">VFX</div>
+    </div>
+    <div class="glass-box" style="padding: 15px; text-align: center; border: 1.5px solid rgba(124, 58, 237, 0.2); min-height: 85px; display: flex; flex-direction: column; justify-content: center;">
+        <div style="font-weight: 800; color: #4c1d95; font-size: 0.85rem;">ILLUSTRATOR</div>
+        <div style="font-size: 0.65rem; color: #666; margin-top: 5px;">Branding</div>
+    </div>
+    <div class="glass-box" style="padding: 15px; text-align: center; border: 1.5px solid rgba(124, 58, 237, 0.2); min-height: 85px; display: flex; flex-direction: column; justify-content: center;">
+        <div style="font-weight: 800; color: #4c1d95; font-size: 0.85rem;">ALIGHT MOTION</div>
+        <div style="font-size: 0.65rem; color: #666; margin-top: 5px;">Mobile Editing</div>
+    </div>
+</div>
+
+<!-- 3. DETAILED SKILLS LIST (LARGE BOX) -->
+<style>
+    .detailed-expertise ul { list-style: none !important; padding-left: 0 !important; margin: 20px 0 0 0 !important; }
+    .detailed-expertise ul li { display: flex !important; align-items: flex-start !important; margin-bottom: 15px !important; font-size: 0.85rem !important; color: #444 !important; line-height: 1.6 !important; }
+    .detailed-expertise ul li b { color: #4c1d95 !important; font-weight: 800 !important; }
+    .detailed-expertise .icon { display: inline-block; width: 25px; text-align: center; margin-right: 12px; font-size: 1.1rem; }
+</style>
+
+<div class="glass-box detailed-expertise" style="margin: 30px 15px; padding: 25px; text-align: left; border: 1.5px solid rgba(124, 58, 237, 0.2);">
+    <div style="font-weight: 900; color: #4c1d95; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 1px;">
+        💡 Skills & Software Expertise
+    </div>
+    <ul>
+        <li><span class="icon">🎞️</span><div><b>Video Editing:</b> (YouTube, Reels, Shorts, Vlogs)</div></li>
+        <li><span class="icon">💥</span><div><b>Adobe After Effects:</b> (Visual Effects & Motion Graphics)</div></li>
+        <li><span class="icon">🎛️</span><div><b>Adobe Premiere Pro:</b> (Timeline Editing)</div></li>
+        <li><span class="icon">🎨</span><div><b>Adobe Illustrator:</b> (Vector Graphics & Branding)</div></li>
+        <li><span class="icon">📱</span><div><b>Alight Motion & KineMaster:</b> (Mobile Editing)</div></li>
+        <li><span class="icon">✍️</span><div><b>Content Writing:</b> (Scriptwriting & Captions)</div></li>
+        <li><span class="icon">🧠</span><div><b>Film Analysis:</b> (Styles & Cinematics)</div></li>
+    </ul>
+</div>
+<div style="margin: 45px 15px 15px 15px; text-align: left; font-family: sans-serif;">
+    <h2 style="color: #4c1d95; font-size: 1.3rem; font-weight: 900; text-transform: uppercase; margin-bottom: 25px; border-left: 5px solid #7c3aed; padding-left: 15px;">
+        MY FIRST PROJECT
+    </h2>
+
+    <div style="border-radius: 20px; overflow: hidden; background: #fff; border: 1px solid #eee; box-shadow: 0 10px 25px rgba(0,0,0,0.1); margin-bottom: 30px;">
+        
+        <div style="width: 100%; max-height: 250px; overflow: hidden; background: #000;">
+            <img src="https://github.com/editorgouthambolli/editorgouthambolli/blob/main/poster.jpg?raw=true" alt="Babu Gari Poster" style="width: 100%; object-fit: cover; display: block;">
+        </div>
+
+        <div style="padding: 20px; display: flex; align-items: flex-start; gap: 15px;">
+            <div style="flex-shrink: 0; text-align: center;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; overflow: hidden; background: #000; padding: 5px; border: 2px solid #00ff80;">
+                    <img src="https://github.com/editorgouthambolli/editorgouthambolli/blob/main/am-logo.jpg?raw=true" alt="AM Logo" style="width: 100%; height: 100%; object-fit: contain;">
+                </div>
+                <div style="font-size: 9px; font-weight: bold; color: #4c1d95; margin-top: 5px;">MOBILE EDIT</div>
+            </div>
+            <div style="flex-grow: 1;">
+                <div style="font-weight: 800; color: #4c1d95; font-size: 1rem; margin-bottom: 8px;">❤️ My Special Journey</div>
+                <p style="font-size: 0.85rem; color: #333; line-height: 1.6; margin: 0; font-style: italic;">
+                    "<b>Babu Gari Lokamantha Mayajalame</b>" — This project will always hold a very special place in my heart. <br><br>
+                    Special thanks to <b>Pruthvi Bro</b> for this opportunity. Edited <b>7 Shorts</b> using mobile.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 25px; align-items: center; padding-bottom: 80px;">
+    
+    <div style="width: 90%; max-width: 350px; background: white; padding: 10px; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        <div style="position: relative; padding-bottom: 177.77%; height: 0; overflow: hidden; border-radius: 15px;">
+            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" src="https://www.youtube.com/embed/qapXhJJNAy8" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <div style="width: 90%; max-width: 350px; background: white; padding: 10px; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        <div style="position: relative; padding-bottom: 177.77%; height: 0; overflow: hidden; border-radius: 15px;">
+            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" src="https://www.youtube.com/embed/QZ-oVwPiynk" allowfullscreen></iframe>
+        </div>
+    </div>
+    
+    </div>

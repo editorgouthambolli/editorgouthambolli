@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goutham Bolli | Cinematic Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #050505;
+            --gold: #d4af37;
+            --glass: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(212, 175, 55, 0.2);
+            --white: #ffffff;
+            --gray: #a0a0a0;
+        }
+
+        /* Smooth Scrolling */
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 40%),
+                              radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.05) 0%, transparent 40%);
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+
+        /* Navigation Bar */
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(8, 8, 8, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--glass-border);
+            z-index: 1000;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+            opacity: 0.7;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+            opacity: 1;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        /* Hero Styling */
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-top: 40px;
+        }
+
+        .name-brand {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(3rem, 10vw, 4.5rem);
+            color: var(--gold);
+            margin: 0;
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+        }
+
+        .tagline {
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            font-size: 0.75rem;
+            color: var(--white);
+            margin-top: 5px;
+            opacity: 0.7;
+        }
+
+        /* The Glass Effect */
+        .glass-panel {
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 40px;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+            transition: 0.3s;
+            animation: float 6s ease-in-out infinite; /* Added float animation */
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .glass-panel:hover {
+            border-color: var(--gold);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+        }
+
+        /* Section Titles */
+        h2 {
+            font-size: 0.8rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        /* Content Styles */
+        .summary-text {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.25rem;
+            text-align: center;
+            color: #efefef;
+        }
+
+        /* Skills Grid with Logos */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            align-items: start;
+        }
+
+        .skill-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .skill-icon {
+            width: 40px; /* Adjust size as needed */
+            height: 40px;
+            object-fit: contain; /* Maintain aspect ratio */
+        }
+
+        .skill-details b {
+            display: block;
+            color: var(--gold);
+            font-size: 0.8rem;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .skill-details p {
+            font-size: 0.85rem;
+            color: var(--gray);
+            margin: 0;
+        }
+
+        /* Education & Background Info */
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .info-row:last-child { border-bottom: none; }
+
+        /* Contact & Buttons */
+        .cta-container {
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .hire-btn {
+            display: inline-block;
+            padding: 16px 45px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: 0.4s ease;
+        }
+
+        .hire-btn:hover {
+            background: var(--gold);
+            color: #000;
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+        }
+
+        .contact-details {
+            font-size: 0.8rem;
+            color: var(--gray);
+            margin-top: 25px;
+            letter-spacing: 2px;
+        }
+
+        .quote {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5rem;
+            color: var(--gold);
+            opacity: 0.5;
+            margin-top: 100px;
+            text-align: center;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            .glass-panel { padding: 30px 20px; }
+            .name-brand { font-size: 3rem; }
+            .info-row { flex-direction: column; text-align: center; gap: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#summary">Summary</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#hobbies">Hobbies</a>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1 class="name-brand">Goutham Bolli</h1>
+            <div class="tagline">Video Editor & Content Creator</div>
+            <div style="margin-top: 20px; font-size: 0.85rem; color: #ccc;">
+                📍 Sircilla, Telangana | 📞 83413 88567
+            </div>
+        </header>
+
+        <div id="summary" class="glass-panel">
+            <p class="summary-text">
+                "Hi everyone! I’m Goutham, a passionate Video Editor and Content Writer, with a strong love for storytelling through visual editing. I turn raw footage into visually compelling videos, ensuring your story is told with maximum impact."
+            </p>
+        </div>
+
+        <h2>The Craft</h2>
+        <div id="skills" class="glass-panel">
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg" alt="Adobe Premiere Pro" class="skill-icon">
+                    <div class="skill-details">
+                        <b>Editing Master</b>
+                        <p>Cinematic Editing with Premiere Pro.</p>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg" alt="Adobe After Effects" class="skill-icon">
+                    <div class="skill-details">
+                        <b>Visual Effects</b>
+                        <p>Advanced VFX & Motion Graphics in After Effects.</p>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Alight_Motion_App_Icon.png" alt="Alight Motion" class="skill-icon">
+                    <div class="skill-details">
+                        <b>Mobile Studio</b>
+                        <p>Expert in Alight Motion.</p>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <b>✍️</b>
+                    <div class="skill-details">
+                        <b>Content Writing</b>
+                        <p>Scriptwriting, Captions & Narrative Building.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="education">Background</h2>
+        <div class="glass-panel">
+            <div class="info-row">
+                <span><b>Matriculation (SSC)</b><br><small style="color:var(--gray)">Thakshashila English High School, Sircilla</small></span>
+                <span style="font-size: 1.6rem; color: var(--gold); font-weight: 300;">80%</span>
+            </div>
+        </div>
+
+        <h2 id="hobbies">Passions</h2>
+        <div class="glass-panel">
+            <div class="info-row">
+                <span>Watching movies and studying their editing techniques</span>
+                <b>🎬</b>
+            </div>
+            <div class="info-row">
+                <span>Analyzing story pacing, transitions, and effects</span>
+                <b>🧠</b>
+            </div>
+            <div class="info-row">
+                <span>Writing content around videos and visual media</span>
+                <b>📝</b>
+            </div>
+        </div>
+
+        <div class="cta-container">
+            <a href="https://wa.me/918341388567" class="hire-btn">Start Collaboration</a>
+            <div class="contact-details">
+                83413 88567 &nbsp; | &nbsp; gouthambolli576@gmail.com
+            </div>
+        </div>
+
+        <div class="quote">Every cut tells a story...</div>
+    </div>
+
+</body>
+</html>

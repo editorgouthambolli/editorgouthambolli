@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goutham Bolli | Cinematic Storyteller</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0; 
+            padding: 20px 10px;
+            /* సాఫ్ట్ సినిమాటిక్ గ్రేడియంట్ */
+            background: linear-gradient(180deg, #ffffff 0%, #f3e8ff 45%, #d8b4fe 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Step 1: Header Design */
+        .glass-header {
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 30px;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+            width: 90%;
+            max-width: 800px;
+            margin-top: 40px;
+        }
+
+        .name {
+            font-size: clamp(2rem, 8vw, 4rem); /* ఫోన్ లో చిన్నగా, లాప్టాప్ లో పెద్దగా మారుతుంది */
+            background: linear-gradient(to bottom, #4c1d95 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 0;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: -1px;
+            filter: drop-shadow(0 5px 15px rgba(139, 92, 246, 0.2));
+        }
+
+        .tagline {
+            letter-spacing: clamp(4px, 2vw, 10px);
+            font-size: clamp(0.6rem, 1.5vw, 0.75rem);
+            color: #5b21b6;
+            text-transform: uppercase;
+            margin-top: 10px;
+            font-weight: 400;
+            opacity: 0.8;
+        }
+
+        /* Step 2: Summary Box Design */
+        .summary-clip {
+            margin: 30px auto;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.25); 
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 25px;
+            width: 90%;
+            max-width: 800px;
+            text-align: left;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+            box-sizing: border-box;
+        }
+
+        .summary-content {
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            line-height: 1.7;
+            color: #2e1065;
+            margin: 0;
+        }
+
+        .summary-content b {
+            color: #7c3aed;
+            font-weight: 700;
+        }
+
+        /* ఫోన్ కోసం స్పెషల్ అడ్జస్ట్మెంట్ */
+        @media (max-width: 600px) {
+            .glass-header { padding: 30px 15px; }
+            .summary-clip { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Step 1: Header -->
+    <div class="glass-header">
+        <h1 class="name">Goutham Bolli</h1>
+        <div class="tagline">THE CINEMATIC STORYTELLER</div>
+    </div>
+
+    <!-- Step 2: Professional Summary -->
+    <div class="summary-clip">
+        <p class="summary-content">
+            Hi everyone! I’m <b>Goutham</b>, a passionate <b>Video Editor</b> and <b>Content Writer</b>, with a strong love for storytelling through visual editing. 
+            My heart lies in video editing, and I specialize in creating engaging and impactful content using tools like <b>Adobe Premiere Pro, After Effects, Alight Motion, and KineMaster.</b>
+            <br><br>
+            With a sharp eye for detail and a creative mindset, I turn raw footage into visually compelling videos. Whether it’s <i>social media content, YouTube edits, or short films</i>, I ensure your story is told with maximum impact.
+        </p>
+    </div>
+
+</body>
+</html>
